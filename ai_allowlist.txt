@@ -1,0 +1,17 @@
+chatgpt.com
+openai.com
+oaiusercontent.com
+oaistatic.com
+ai.com
+anthropic.com
+claude.ai
+google.com
+gstatic.com
+googleapis.com
+youtube.com
+googlevideo.com
+github.com
+raw.githubusercontent.com
+huggingface.co
+apple.com
+icloud.com
