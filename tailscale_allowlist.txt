@@ -1,0 +1,8 @@
+tailscale.com
+login.tailscale.com
+controlplane.tailscale.com
+api.tailscale.com
+auth.tailscale.com
+derp.io
+derp.tailscale.com
+*.derp.tailscale.com
